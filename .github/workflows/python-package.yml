@@ -4,8 +4,8 @@
 name: Python package
 
 on:
-    pull_request:
-    branches: [ "main" ]
+  pull_request:
+    branches: ["main"]
 
 jobs:
   build:
@@ -36,8 +36,3 @@ jobs:
     - name: Test with pytest
       run: |
         pytest --verbose
-
-
-
-        
-        

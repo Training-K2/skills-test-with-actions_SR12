@@ -69,7 +69,6 @@ def test_get_nth_fibonacci_negative():
     with pytest.raises(ValueError, match="n cannot be negative"):
         get_nth_fibonacci(-1)
 
-
 def test_get_nth_fibonacci_ten():
     """Test with n=10."""
     # Arrange
